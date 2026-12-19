@@ -1,0 +1,85 @@
+title: Apps by Sandro Gumz
+description: Independent iPhone, iPad and Mac apps by Sandro Gumz, a developer in Australia. Photo tools, a composition coach camera, a shared pet care log, a school timetable and live website analytics.
+url: https://sgumz.github.io
+baseurl: /apps
+lang: en
+author:
+  name: Sandro Gumz
+  url: https://sgumz.com
+social:
+  name: Sandro Gumz
+  links:
+    - https://sgumz.com
+    - https://github.com/sgumz
+    - https://apps.apple.com/us/developer/sandro-gumz/id1194790286
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+readme_index:
+  enabled: true
+  with_frontmatter: true
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "camera-grid" }
+    values:
+      title: "Camera Grid: Composition Coach for iPhone and iPad"
+      description: "Camera Grid reads each scene, picks one of 35 composition guides and scores your framing live, with one coaching tip at a time and a free daily photo challenge."
+      app: { name: "Camera Grid: Composition Coach", appstore: "https://apps.apple.com/app/id6814323181", site: "https://cameragrid.app", category: "PhotographyApplication", os: "iOS" }
+  - scope: { path: "mergehdr" }
+    values:
+      title: "MergeHDR: Merge Bracketed Photos into HDR"
+      description: "MergeHDR finds the exposure brackets in your photo library and merges each set into a natural HDR photo on your device, on iPhone, iPad, Mac and Android."
+      app: { name: "MergeHDR: Auto HDR Photo Merge", appstore: "https://apps.apple.com/app/id6793486041", play: "https://play.google.com/store/apps/details?id=app.mergehdr", site: "https://mergehdr.app", category: "PhotographyApplication", os: "iOS, macOS, Android" }
+  - scope: { path: "raw-to-heic" }
+    values:
+      title: "Raw To HEIC: Convert RAW Photos to HEIC on iPhone"
+      description: "Raw To HEIC shrinks camera RAW and ProRAW files into compact HEIC on iPhone, iPad, Mac and Android, keeping albums, favourites, HDR and metadata intact."
+      app: { name: "Raw To HEIC: Photo Converter", appstore: "https://apps.apple.com/app/id6763160757", play: "https://play.google.com/store/apps/details?id=com.sgumz.rawtoheic", site: "https://rawtoheic.app", category: "PhotographyApplication", os: "iOS, macOS, Android" }
+  - scope: { path: "filters" }
+    values:
+      title: "Filters: Find Photos by Colour on iPhone"
+      description: "Filters finds photos in your library by dominant colour, busyness and subject, all on your device, on iPhone, iPad, Mac, Apple Vision Pro and Android."
+      app: { name: "Filters - Find Photos by Color", appstore: "https://apps.apple.com/app/id6796959046", play: "https://play.google.com/store/apps/details?id=com.sgumz.filters", site: "https://filters.app", category: "PhotographyApplication", os: "iOS, macOS, visionOS, Android" }
+  - scope: { path: "photo-geotag" }
+    values:
+      title: "Photo Geotag: Add GPS Location to Photos on iPhone"
+      description: "Photo Geotag adds missing GPS locations to camera photos using the geotagged iPhone shots around them, with honest confidence and undo, on iPhone, iPad and Mac."
+      app: { name: "Photo Geotag: Add GPS Location", appstore: "https://apps.apple.com/app/id6799904905", site: "https://photogeotag.app", category: "PhotographyApplication", os: "iOS, macOS" }
+  - scope: { path: "copyrighted" }
+    values:
+      title: "Copyrighted: Add Copyright to Photo Metadata on iPhone"
+      description: "Scan your photos, see which carry your copyright, and stamp name, credit and notice into EXIF, IPTC and XMP in bulk, losslessly, on iPhone, iPad and Mac."
+      app: { name: "Copyrighted: Photo Metadata", appstore: "https://apps.apple.com/app/id6811917211", site: "https://copyrighted.app", category: "PhotographyApplication", os: "iOS, macOS" }
+  - scope: { path: "photo-tape" }
+    values:
+      title: "Photo Tape: Daily Photo Widget for Friends and Couples"
+      description: "Send one photo a day to the people you love and it lands on their Home Screen widget. Private through your own iCloud, with stickers, notes and albums."
+      app: { name: "Photo Tape: Daily Photo Widget", appstore: "https://apps.apple.com/app/id6800942425", site: "https://phototape.app", category: "SocialNetworkingApplication", os: "iOS, macOS, watchOS, tvOS, visionOS" }
+  - scope: { path: "petbell" }
+    values:
+      title: "Petbell: Shared Pet Care App for Families"
+      description: "One tap logs a walk, meal or dose and the whole family sees it. Petbell keeps a shared pet care log on iPhone, iPad, Mac, Apple Watch and Android."
+      app: { name: "Petbell: Shared Pet Care Log", appstore: "https://apps.apple.com/app/id6737444017", play: "https://play.google.com/store/apps/details?id=pet.peanutty.app", site: "https://petbell.app", category: "LifestyleApplication", os: "iOS, macOS, watchOS, Android" }
+  - scope: { path: "agenda1" }
+    values:
+      title: "Agenda1: School Timetable and Room Booking App"
+      description: "Teachers book labs and equipment, students share one class agenda for exams and homework. Free for teachers and students on iPhone, iPad, Android and web."
+      app: { name: "Agenda1: School Timetable", appstore: "https://apps.apple.com/app/id1194790287", play: "https://play.google.com/store/apps/details?id=br.com.agenda1.app", site: "https://agenda1.app", category: "EducationalApplication", os: "iOS, Android, Web" }
+  - scope: { path: "site-pulse" }
+    values:
+      title: "Site Pulse: Live Google Analytics 4 on iPhone and Mac"
+      description: "See your GA4 visitors live on the iPhone Lock Screen, Mac menu bar, widgets and Apple Watch, with spike alerts and read-only access to your Analytics."
+      app: { name: "Site Pulse: Live Web Analytics", appstore: "https://apps.apple.com/app/id6823016150", site: "https://ga4live.app", category: "BusinessApplication", os: "iOS, macOS, watchOS, tvOS, visionOS" }
